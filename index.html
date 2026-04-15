@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moj Školski Projekt - SJWP & RM</title>
+<style>
+       /* OSNOVNI DIZAJN I OSOBNI ŠTIH */
+       :root {
+           --glavna-boja: #2c3e50;
+           --akcent-boja: #3498db;
+           --pozadina: #f4f7f6;
+           --tekst: #333;
+       }
+       body {
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           line-height: 1.6;
+           color: var(--tekst);
+           background-color: var(--pozadina);
+           margin: 0;
+           padding: 0;
+       }
+       /* LOGIČAN IZBORNIK / NAVIGACIJA */
+       nav {
+           background: var(--glavna-boja);
+           color: white;
+           padding: 1rem;
+           position: sticky;
+           top: 0;
+           display: flex;
+           justify-content: center;
+           border-bottom: 4px solid var(--akcent-boja); /* Osobni detalj - linija */
+       }
+       nav a {
+           color: white;
+           text-decoration: none;
+           margin: 0 15px;
+           font-weight: bold;
+       }
+       nav a:hover {
+           color: var(--akcent-boja);
+       }
+       .container {
+           max-width: 1000px;
+           margin: 20px auto;
+           padding: 20px;
+           background: white;
+           box-shadow: 0 0 10px rgba(0,0,0,0.1);
+       }
+       section { margin-bottom: 40px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+       h2 { color: var(--glavna-boja); border-left: 5px solid var(--akcent-boja); padding-left: 10px; }
+       /* TABLICA I LISTE */
+       table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+       table, th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+       th { background-color: var(--glavna-boja); color: white; }
+       tr:nth-child(even) { background-color: #f2f2f2; }
+       /* SLIKE I OBRASCI */
+       .img-placeholder {
+           max-width: 100%;
+           height: auto;
+           border-radius: 8px;
+           display: block;
+           margin: 10px 0;
+       }
+       .certifikat {
+           background: #e8f4fd;
+           padding: 10px;
+           border-radius: 5px;
+           margin-top: 10px;
+       }
+</style>
+</head>
+<body>
+<nav>
+<a href="#o-meni">O meni/Školi</a>
+<a href="#sjwp">SJWP</a>
+<a href="#rm">Mreže</a>
+<a href="#poveznice">Poveznice</a>
+<a href="#diplome">Certifikati</a>
+</nav>
+<div class="container">
+<section id="o-meni">
+<h2>O meni i školi</h2>
+<p>Pozdrav! Ja sam učenik koji se zanima za web programiranje i računalne mreže. Pohađam tehničku školu, a slobodno vrijeme provodim baveći se sportom i istraživanjem novih tehnologija.</p>
+<ul>
+<li><strong>Interesi:</strong> SQL baze podataka, Backend razvoj, Cyber security.</li>
+<li><strong>Škola:</strong> Tehnička škola (Smjer: Tehničar za računalstvo).</li>
+</ul>
+</section>
+<section id="sjwp">
+<h2>Sustavi za javno web posluživanje (SJWP)</h2>
+<p>Ovdje se nalaze vježbe rađene u okviru predmeta SJWP.</p>
+<h3>Raspored vježbi (Tablica)</h3>
+<table>
+<thead>
+<tr>
+<th>Br. Vježbe</th>
+<th>Naziv teme</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Vježba 1</td><td>Uvod u HTML i CSS</td><td>Dovršeno</td></tr>
+<tr><td>Vježba 2</td><td>Obrasci i validacija</td><td>Dovršeno</td></tr>
+<tr><td>Vježba 3</td><td>SQL i PHP povezivanje</td><td>U tijeku</td></tr>
+</tbody>
+</table>
+<h3>Primjer vježbe (Renderirani obrazac)</h3>
+<form style="background: #f9f9f9; padding: 15px; border-radius: 5px;">
+<label>Ime vježbe:</label><br>
+<input type="text" placeholder="Unesite naziv..."><br><br>
+<button type="button" onclick="alert('Vježba uspješno poslana!')">Pošalji vježbu</button>
+</form>
+</section>
+<section id="rm">
+<h2>Računalne mreže (RM / URM)</h2>
+<p><strong>Seminarski rad:</strong> "Analiza sigurnosti Wi-Fi protokola (WPA3)".</p>
+<p>U ovom radu istražio sam kako moderni protokoli štite kućne mreže od napada...</p>
+<h3>Vježbe iz RM:</h3>
+<ol>
+<li>Konfiguracija statičkih ruta na Cisco routeru.</li>
+<li>Postavljanje DHCP servera u Packet Traceru.</li>
+<li>Analiza prometa pomoću Wireshark alata.</li>
+</ol>
+<h3>Istraživanje (LV12)</h3>
+<p>Rezultati istraživanja tržišta rada za mrežne administratore u 2026. godini pokazuju porast potražnje za stručnjacima u oblaku (Cloud).</p>
+</section>
+<section id="diplome">
+<h2>Osobni uspjesi i certifikati</h2>
+<div class="certifikat">
+<strong>Cisco IT Essentials</strong> - Izdan: Siječanj 2025.
+</div>
+<div class="certifikat">
+<strong>Diploma za 1. mjesto na školskom natjecanju</strong> - Svibanj 2024.
+</div>
+<img src="https://via.placeholder.com/300x150" alt="Slika diplome" class="img-placeholder">
+</section>
+<section id="poveznice">
+<h2>Korisne poveznice</h2>
+<h3>Za učenje SJWP:</h3>
+<ul>
+<li><a href="https://www.w3schools.com/sql/" target="_blank">W3Schools SQL Tutorial</a></li>
+<li><a href="https://developer.mozilla.org/en-US/" target="_blank">MDN Web Docs</a></li>
+</ul>
+<h3>Ostali izvori:</h3>
+<ul>
+<li><a href="https://www.netacad.com/" target="_blank">Cisco Networking Academy</a></li>
+<li><a href="https://github.com/" target="_blank">GitHub - Pohrana koda</a></li>
+</ul>
+</section>
+</div>
+<footer style="text-align: center; padding: 20px; font-size: 0.8rem; color: #777;">
+&copy; 2026 Moj Projekt. Svi materijali su ažurni i bez suvišnog sadržaja.
+</footer>
+</body>
+</html>
